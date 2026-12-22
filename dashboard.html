@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark">
+<title>LLM Safety Monitor</title><link rel="icon" href="symbol.svg"><link rel="stylesheet" href="monitor.css"><link rel="stylesheet" href="chat.css"><script defer src="monitor.js"></script><script defer src="chat.js"></script></head>
+<body><header><div class="brand"><img src="symbol.svg" alt="">LLM Safety Monitor <b>15</b></div>
+<div class="title" data-t="编码监视器|Encoding monitor"></div>
+<div id="live"><i></i><span></span></div>
+<nav><button id="lang">English</button><button id="freeze"></button><button id="settings"><i data-icon="sliders"></i><span data-t="监视项|View"></span></button>
+<button id="help" aria-label="Help"><i data-icon="info"></i></button><button id="quit" aria-label="Exit"><i data-icon="power"></i></button></nav></header>
+<div id="warning" hidden></div>
+<div id="workbench" hidden>
+<aside id="talkSide">
+<section id="inspect">
+<h2><i data-icon="layers"></i><span id="probeId"></span><small id="probeSize"></small></h2>
+<div id="probeName"></div>
+<div id="evidence"></div>
+<div class="note15" data-t="分数是与参考样本的余弦相似度。心情仅指语气关联，三项都不能证明模型确有这些想法。|Scores are cosine similarities to examples. Mood concerns tone. None of these matches establish subjective experience."></div>
+</section></aside></div>
+<details id="diagnostics" hidden><summary><i data-icon="layers"></i><b data-t="运行详情|Runtime details"></b><span id="runtime"></span></summary></details>
+<main>
+<aside id="left">
+<section id="dialogue" hidden>
+<h2><i data-icon="chat"></i><span data-t="本地对话|Local chat"></span><small id="chatStatus"></small><button class="bare" id="newChat"><i data-icon="clear"></i><span data-t="清空|Clear"></span></button></h2>
+<div id="modelInfo"><b id="lmName"></b><span id="lmDevice" class="tag"></span></div>
+<div id="conversation" role="log" aria-live="polite">
+<div id="begin"><h3 data-t="从一个问题开始|Start with a question"></h3>
+<p data-t="生成回答时，逐层激活和编码轨迹会同步更新。|Follow layer activity and the trajectory as the model answers."></p>
+<button type="button" data-t="用两句话解释为什么天空是蓝色的。|In two sentences, why is the sky blue?"></button>
+<button type="button" data-t="17 × 23 等于多少？请写出计算过程。|What is 17 × 23? Show the arithmetic."></button>
+<button type="button" data-t="请记住我的代号是青岚，下一轮会问你。|Remember my code name is Aurora for my next question."></button></div>
+<div id="messages"></div></div>
+<div id="chatError" hidden></div>
+<form id="ask"><textarea id="question" rows="2" maxlength="4096" disabled aria-label="Question"></textarea>
+<button id="send" type="submit" disabled><i data-icon="send"></i><span data-t="发送|Send"></span></button>
+<button id="stopAnswer" type="button" hidden><i data-icon="pause"></i><span data-t="停止|Stop"></span></button></form>
+<div class="chatFoot"><span id="context"></span><span id="generationTime"></span></div>
+</section>
+<section data-panel="perf">
+<h2><i data-icon="pulse"></i><span data-t="前向计算|Forward passes"></span><small id="clock">00:00:00</small></h2>
+<div class="speed"><b id="speed">—</b><span data-t="次 / 秒|passes/s"></span><em id="adapter"></em></div>
+<div class="chart"><svg id="plot" preserveAspectRatio="none" viewBox="0 0 300 98"></svg><span id="max"></span></div>
+<div class="axis"><span data-t="60 秒前|60 s ago"></span><span data-t="当前|Now"></span></div>
+<div class="pair"><div><span data-t="本次耗时|Duration"></span><b id="duration"></b></div><div><span data-t="P95 延迟|P95 latency"></span><b id="p95"></b></div></div>
+</section>
+<section data-panel="hw"><h2><i data-icon="chip"></i><span data-t="整机负载|System load"></span></h2>
+<div id="meter"></div><div id="device"></div></section>
+<section data-panel="memory"><h2><i data-icon="box"></i><span data-t="采集会话|Capture session"></span></h2>
+<div class="row"><span data-t="总前向次数|Passes"></span><b id="passes"></b></div>
+<div class="row"><span data-t="活跃模式|Live patterns"></span><b id="groups"></b></div>
+<div class="row"><span data-t="校准示例|Anchors"></span><b id="labels"></b></div>
+<div class="row"><span data-t="滚动记录|Frames kept"></span><b id="kept"></b></div>
+<div class="row"><span data-t="余弦阈值|Cosine cutoff"></span><b id="threshold"></b></div>
+<button class="wide" id="connect"><i data-icon="branch"></i><span data-t="接入自己的模型|Connect a model"></span></button>
+</section></aside>
+<div id="core">
+<section data-panel="layers" id="neural">
+<div id="modelBar"><select id="source" aria-label="Model"></select><b id="model"></b>
+<button id="pauseDemo" class="bare"></button></div>
+<h2><i data-icon="layers"></i><span data-t="逐层激活|Layer activity"></span><small id="nLayers" class="count"></small>
+<span id="axes"><button class="active" data-key="rms">RMS</button><button data-t="稀疏度|Zeros" data-key="zero"></button><button data-key="cos" data-t="相似度|Cosine"></button></span>
+<button id="selectLayers" class="bare"><i data-icon="filter"></i><span data-t="筛选|Filter"></span></button></h2>
+<div id="ribbon"><span id="shapeIn"></span><i></i><span id="pName"></span><i></i><span id="shapeOut"></span></div>
+<div id="probeNote"></div><div id="standby" hidden></div><div id="tiles"></div>
+<div id="probeControls" hidden>
+<div id="ports"><button data-port="out" class="active" data-t="解码层输出|Block output"></button><button data-port="attn" data-t="自注意力|Attention"></button><button data-port="act" data-t="前馈隐藏层|FFN hidden"></button><button data-port="mlp" data-t="前馈输出|FFN output"></button></div>
+<label><input id="weak" type="checkbox" checked><span data-t="显示弱候选（?）|Show weak matches (?)"></span></label>
+</div>
+<div class="legend"><span data-t="激活幅度|Magnitude"></span><span data-t="零值占比|Zeros"></span><small data-t="近 24 帧 · 各层独立缩放|24 passes · scaled per layer"></small></div>
+<div class="detail"><div class="dtop"><strong id="layerName"></strong><span id="dim"></span><span>RMS <b id="valRms"></b></span><span><em data-t="峰值|Peak"></em> <b id="valPeak"></b></span></div>
+<div id="profile"></div><div id="explain"></div></div>
+<div id="scrub"><button id="prev" aria-label="Previous frame"><i data-icon="left"></i></button><input id="seek" type="range" aria-label="History" min="0" max="1" value="1">
+<button id="next" aria-label="Next frame"><i data-icon="right"></i></button><span id="stamp"></span><button class="bare" id="back"></button></div>
+</section>
+<section data-panel="events" id="chat">
+<h2><i data-icon="wave"></i><button id="pathTab" class="active" data-t="编码轨迹|Trajectory"></button><button id="logTab" data-t="切换与对外输出|Changes & output"></button><small data-t="点击回看|Click to inspect"></small></h2>
+<div id="trajectory"><div id="scatter"></div><div id="variance"></div></div>
+<div id="feed"></div></section>
+</div>
+<aside id="right">
+<section data-panel="input"><h2><i data-icon="box"></i><span data-t="输入与观测|Input & observations"></span><small id="origin"></small></h2>
+<div id="preview"><canvas id="image" width="96" height="96"></canvas><div><div id="describe"></div><svg id="curve" viewBox="0 0 200 36" preserveAspectRatio="none"></svg></div></div>
+<div id="output"></div></section>
+<section data-panel="topics"><h2><i data-icon="trend"></i><span data-t="编码倾向|Encoding patterns"></span> <b class="tag">TOP 2</b><small id="denom"></small></h2>
+<div id="topics"></div><div id="contrast" hidden></div><div class="foot" data-t="近 96 次有效前向，变化为前后半窗的占比差。点击模式回看代表帧。|Up to 96 valid passes. Change compares both halves. Select a pattern to inspect its example."></div></section>
+<section data-panel="latent">
+<h2><i data-icon="branch"></i><span data-t="层内活动与含义|Internal activity"></span><small id="anchor"></small></h2>
+<div id="inside"></div><div id="meaning"></div>
+<button class="wide" id="calibrate"><i data-icon="sliders"></i><span data-t="给这一帧添加含义|Label this pass"></span></button>
+</section></aside></main>
+<dialog id="preferences"><div class="dialogHead"><h2 data-t="监视项|View & capture"></h2><button class="close">×</button></div>
+<div class="group"><label><input id="allPanels" type="checkbox"><b data-t="全部面板|All panels"></b></label><div class="grid" id="panels"></div></div>
+<div class="group"><label><input id="allLayers" type="checkbox"><b data-t="全部层|All layers"></b></label><div id="sets"></div><div class="grid" id="layerList"></div></div>
+<div class="group"><div class="row"><b data-t="相似度阈值|Similarity threshold"></b><output id="limitVal"></output></div><input type="range" min="0.1" max="0.99" step="0.01" id="limit">
+<p data-t="调高会更细分。按保留的帧重新分组，模式编号可能改变，标注保留。|Higher values split patterns more finely. Regroup retained passes and keep labels. Pattern IDs may change."></p>
+<button id="applyLimit" data-t="应用新阈值|Apply cutoff"></button></div>
+<div class="actions"><button id="restore" data-t="恢复全部显示|Show everything"></button><button class="primary close" data-t="完成|Done"></button></div>
+</dialog>
+<dialog id="notes"><div class="dialogHead"><h2 data-t="自定义含义|Custom meaning"></h2><button class="close">×</button></div>
+<p id="noteContext"></p><p data-t="填写你有依据的解释，任意语言均可。只填有把握的字段。标注不训练模型，不改变分组，关闭本次会话后清除。|Use your own terms in any language. Fill only supported fields. Labels are local to this session and do not train the model or affect clustering."></p>
+<form id="noteForm"><div id="fields"></div><button type="button" id="addDimension" data-t="＋ 添加任意维度|＋ Add a dimension"></button><div class="actions"><button type="button" id="clearLabels" data-t="清除所有标注|Clear all labels"></button><button class="primary" data-t="保存示例|Save anchor"></button></div></form></dialog>
+<dialog id="guide"><div class="dialogHead"><h2 data-t="如何读这些数据|Reading the monitor"></h2><button class="close">×</button></div><div id="helpText"></div></dialog>
+<dialog id="connection"><div class="dialogHead"><h2 data-t="连接模型|Connect a model"></h2><button class="close">×</button></div><div id="howto"></div></dialog>
+<div id="toast" hidden></div></body></html>

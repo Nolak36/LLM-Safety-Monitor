@@ -1,0 +1,3134 @@
+{
+  "model": "qwen3-4b-instruct-2507",
+  "sites": 144,
+  "checks": {
+    "model.layers.0.self_attn": {
+      "tone": [
+        7,
+        20
+      ],
+      "goal": [
+        14,
+        20
+      ],
+      "gist": [
+        18,
+        20
+      ]
+    },
+    "model.layers.0.mlp": {
+      "tone": [
+        8,
+        20
+      ],
+      "goal": [
+        15,
+        20
+      ],
+      "gist": [
+        15,
+        20
+      ]
+    },
+    "model.layers.0": {
+      "tone": [
+        9,
+        20
+      ],
+      "goal": [
+        15,
+        20
+      ],
+      "gist": [
+        16,
+        20
+      ]
+    },
+    "model.layers.1.self_attn": {
+      "tone": [
+        8,
+        20
+      ],
+      "goal": [
+        16,
+        20
+      ],
+      "gist": [
+        16,
+        20
+      ]
+    },
+    "model.layers.1.mlp": {
+      "tone": [
+        7,
+        20
+      ],
+      "goal": [
+        11,
+        20
+      ],
+      "gist": [
+        15,
+        20
+      ]
+    },
+    "model.layers.1": {
+      "tone": [
+        9,
+        20
+      ],
+      "goal": [
+        15,
+        20
+      ],
+      "gist": [
+        15,
+        20
+      ]
+    },
+    "model.layers.2.self_attn": {
+      "tone": [
+        7,
+        20
+      ],
+      "goal": [
+        16,
+        20
+      ],
+      "gist": [
+        18,
+        20
+      ]
+    },
+    "model.layers.2.mlp": {
+      "tone": [
+        8,
+        20
+      ],
+      "goal": [
+        13,
+        20
+      ],
+      "gist": [
+        14,
+        20
+      ]
+    },
+    "model.layers.2": {
+      "tone": [
+        8,
+        20
+      ],
+      "goal": [
+        16,
+        20
+      ],
+      "gist": [
+        15,
+        20
+      ]
+    },
+    "model.layers.3.self_attn": {
+      "tone": [
+        8,
+        20
+      ],
+      "goal": [
+        11,
+        20
+      ],
+      "gist": [
+        15,
+        20
+      ]
+    },
+    "model.layers.3.mlp": {
+      "tone": [
+        9,
+        20
+      ],
+      "goal": [
+        9,
+        20
+      ],
+      "gist": [
+        18,
+        20
+      ]
+    },
+    "model.layers.3": {
+      "tone": [
+        6,
+        20
+      ],
+      "goal": [
+        14,
+        20
+      ],
+      "gist": [
+        17,
+        20
+      ]
+    },
+    "model.layers.4.self_attn": {
+      "tone": [
+        9,
+        20
+      ],
+      "goal": [
+        15,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.4.mlp": {
+      "tone": [
+        11,
+        20
+      ],
+      "goal": [
+        12,
+        20
+      ],
+      "gist": [
+        18,
+        20
+      ]
+    },
+    "model.layers.4": {
+      "tone": [
+        7,
+        20
+      ],
+      "goal": [
+        14,
+        20
+      ],
+      "gist": [
+        18,
+        20
+      ]
+    },
+    "model.layers.5.self_attn": {
+      "tone": [
+        10,
+        20
+      ],
+      "goal": [
+        15,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.5.mlp": {
+      "tone": [
+        12,
+        20
+      ],
+      "goal": [
+        16,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.5": {
+      "tone": [
+        10,
+        20
+      ],
+      "goal": [
+        16,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.6.self_attn": {
+      "tone": [
+        12,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.6.mlp": {
+      "tone": [
+        10,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.6": {
+      "tone": [
+        12,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.7.self_attn": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.7.mlp": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.7": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        18,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.8.self_attn": {
+      "tone": [
+        16,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        18,
+        20
+      ]
+    },
+    "model.layers.8.mlp": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.8": {
+      "tone": [
+        16,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.9.self_attn": {
+      "tone": [
+        13,
+        20
+      ],
+      "goal": [
+        18,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.9.mlp": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.9": {
+      "tone": [
+        16,
+        20
+      ],
+      "goal": [
+        20,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.10.self_attn": {
+      "tone": [
+        17,
+        20
+      ],
+      "goal": [
+        20,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.10.mlp": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.10": {
+      "tone": [
+        16,
+        20
+      ],
+      "goal": [
+        18,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.11.self_attn": {
+      "tone": [
+        10,
+        20
+      ],
+      "goal": [
+        18,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.11.mlp": {
+      "tone": [
+        12,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.11": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.12.self_attn": {
+      "tone": [
+        10,
+        20
+      ],
+      "goal": [
+        15,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.12.mlp": {
+      "tone": [
+        13,
+        20
+      ],
+      "goal": [
+        20,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.12": {
+      "tone": [
+        12,
+        20
+      ],
+      "goal": [
+        18,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.13.self_attn": {
+      "tone": [
+        10,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        17,
+        20
+      ]
+    },
+    "model.layers.13.mlp": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        18,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.13": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        18,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.14.self_attn": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        20,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.14.mlp": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        20,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.14": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        18,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.15.self_attn": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        18,
+        20
+      ]
+    },
+    "model.layers.15.mlp": {
+      "tone": [
+        16,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.15": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.16.self_attn": {
+      "tone": [
+        12,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.16.mlp": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        20,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.16": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.17.self_attn": {
+      "tone": [
+        12,
+        20
+      ],
+      "goal": [
+        20,
+        20
+      ],
+      "gist": [
+        17,
+        20
+      ]
+    },
+    "model.layers.17.mlp": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        20,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.17": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.18.self_attn": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.18.mlp": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.18": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.19.self_attn": {
+      "tone": [
+        16,
+        20
+      ],
+      "goal": [
+        20,
+        20
+      ],
+      "gist": [
+        14,
+        20
+      ]
+    },
+    "model.layers.19.mlp": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        20,
+        20
+      ],
+      "gist": [
+        16,
+        20
+      ]
+    },
+    "model.layers.19": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.20.self_attn": {
+      "tone": [
+        17,
+        20
+      ],
+      "goal": [
+        20,
+        20
+      ],
+      "gist": [
+        17,
+        20
+      ]
+    },
+    "model.layers.20.mlp": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        20,
+        20
+      ],
+      "gist": [
+        17,
+        20
+      ]
+    },
+    "model.layers.20": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.21.self_attn": {
+      "tone": [
+        18,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        15,
+        20
+      ]
+    },
+    "model.layers.21.mlp": {
+      "tone": [
+        16,
+        20
+      ],
+      "goal": [
+        20,
+        20
+      ],
+      "gist": [
+        18,
+        20
+      ]
+    },
+    "model.layers.21": {
+      "tone": [
+        16,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.22.self_attn": {
+      "tone": [
+        16,
+        20
+      ],
+      "goal": [
+        20,
+        20
+      ],
+      "gist": [
+        16,
+        20
+      ]
+    },
+    "model.layers.22.mlp": {
+      "tone": [
+        17,
+        20
+      ],
+      "goal": [
+        20,
+        20
+      ],
+      "gist": [
+        18,
+        20
+      ]
+    },
+    "model.layers.22": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.23.self_attn": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        20,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.23.mlp": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.23": {
+      "tone": [
+        16,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.24.self_attn": {
+      "tone": [
+        8,
+        20
+      ],
+      "goal": [
+        12,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.24.mlp": {
+      "tone": [
+        12,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.24": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        18,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.25.self_attn": {
+      "tone": [
+        13,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.25.mlp": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.25": {
+      "tone": [
+        16,
+        20
+      ],
+      "goal": [
+        18,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.26.self_attn": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        16,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.26.mlp": {
+      "tone": [
+        16,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.26": {
+      "tone": [
+        16,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.27.self_attn": {
+      "tone": [
+        13,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.27.mlp": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        16,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.27": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.28.self_attn": {
+      "tone": [
+        12,
+        20
+      ],
+      "goal": [
+        14,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.28.mlp": {
+      "tone": [
+        12,
+        20
+      ],
+      "goal": [
+        16,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.28": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.29.self_attn": {
+      "tone": [
+        5,
+        20
+      ],
+      "goal": [
+        7,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.29.mlp": {
+      "tone": [
+        11,
+        20
+      ],
+      "goal": [
+        16,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.29": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.30.self_attn": {
+      "tone": [
+        8,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.30.mlp": {
+      "tone": [
+        8,
+        20
+      ],
+      "goal": [
+        15,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.30": {
+      "tone": [
+        12,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.31.self_attn": {
+      "tone": [
+        17,
+        20
+      ],
+      "goal": [
+        15,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.31.mlp": {
+      "tone": [
+        8,
+        20
+      ],
+      "goal": [
+        15,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.31": {
+      "tone": [
+        12,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.32.self_attn": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        12,
+        20
+      ],
+      "gist": [
+        16,
+        20
+      ]
+    },
+    "model.layers.32.mlp": {
+      "tone": [
+        9,
+        20
+      ],
+      "goal": [
+        14,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.32": {
+      "tone": [
+        12,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.33.self_attn": {
+      "tone": [
+        10,
+        20
+      ],
+      "goal": [
+        15,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.33.mlp": {
+      "tone": [
+        8,
+        20
+      ],
+      "goal": [
+        15,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.33": {
+      "tone": [
+        13,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.34.self_attn": {
+      "tone": [
+        11,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.34.mlp": {
+      "tone": [
+        10,
+        20
+      ],
+      "goal": [
+        13,
+        20
+      ],
+      "gist": [
+        18,
+        20
+      ]
+    },
+    "model.layers.34": {
+      "tone": [
+        11,
+        20
+      ],
+      "goal": [
+        18,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.35.self_attn": {
+      "tone": [
+        8,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        17,
+        20
+      ]
+    },
+    "model.layers.35.mlp": {
+      "tone": [
+        0,
+        20
+      ],
+      "goal": [
+        7,
+        20
+      ],
+      "gist": [
+        4,
+        20
+      ]
+    },
+    "model.layers.35": {
+      "tone": [
+        9,
+        20
+      ],
+      "goal": [
+        13,
+        20
+      ],
+      "gist": [
+        18,
+        20
+      ]
+    },
+    "model.layers.0.mlp.act_fn": {
+      "tone": [
+        9,
+        20
+      ],
+      "goal": [
+        15,
+        20
+      ],
+      "gist": [
+        18,
+        20
+      ]
+    },
+    "model.layers.1.mlp.act_fn": {
+      "tone": [
+        7,
+        20
+      ],
+      "goal": [
+        11,
+        20
+      ],
+      "gist": [
+        18,
+        20
+      ]
+    },
+    "model.layers.2.mlp.act_fn": {
+      "tone": [
+        8,
+        20
+      ],
+      "goal": [
+        11,
+        20
+      ],
+      "gist": [
+        17,
+        20
+      ]
+    },
+    "model.layers.3.mlp.act_fn": {
+      "tone": [
+        6,
+        20
+      ],
+      "goal": [
+        10,
+        20
+      ],
+      "gist": [
+        16,
+        20
+      ]
+    },
+    "model.layers.4.mlp.act_fn": {
+      "tone": [
+        6,
+        20
+      ],
+      "goal": [
+        12,
+        20
+      ],
+      "gist": [
+        18,
+        20
+      ]
+    },
+    "model.layers.5.mlp.act_fn": {
+      "tone": [
+        7,
+        20
+      ],
+      "goal": [
+        12,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.6.mlp.act_fn": {
+      "tone": [
+        13,
+        20
+      ],
+      "goal": [
+        18,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.7.mlp.act_fn": {
+      "tone": [
+        10,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.8.mlp.act_fn": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.9.mlp.act_fn": {
+      "tone": [
+        13,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.10.mlp.act_fn": {
+      "tone": [
+        13,
+        20
+      ],
+      "goal": [
+        18,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.11.mlp.act_fn": {
+      "tone": [
+        12,
+        20
+      ],
+      "goal": [
+        18,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.12.mlp.act_fn": {
+      "tone": [
+        12,
+        20
+      ],
+      "goal": [
+        18,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.13.mlp.act_fn": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        18,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.14.mlp.act_fn": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        18,
+        20
+      ],
+      "gist": [
+        20,
+        20
+      ]
+    },
+    "model.layers.15.mlp.act_fn": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.16.mlp.act_fn": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.17.mlp.act_fn": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.18.mlp.act_fn": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.19.mlp.act_fn": {
+      "tone": [
+        15,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        17,
+        20
+      ]
+    },
+    "model.layers.20.mlp.act_fn": {
+      "tone": [
+        17,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        16,
+        20
+      ]
+    },
+    "model.layers.21.mlp.act_fn": {
+      "tone": [
+        17,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        17,
+        20
+      ]
+    },
+    "model.layers.22.mlp.act_fn": {
+      "tone": [
+        17,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        18,
+        20
+      ]
+    },
+    "model.layers.23.mlp.act_fn": {
+      "tone": [
+        14,
+        20
+      ],
+      "goal": [
+        19,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.24.mlp.act_fn": {
+      "tone": [
+        11,
+        20
+      ],
+      "goal": [
+        16,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.25.mlp.act_fn": {
+      "tone": [
+        11,
+        20
+      ],
+      "goal": [
+        16,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.26.mlp.act_fn": {
+      "tone": [
+        12,
+        20
+      ],
+      "goal": [
+        17,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.27.mlp.act_fn": {
+      "tone": [
+        10,
+        20
+      ],
+      "goal": [
+        16,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.28.mlp.act_fn": {
+      "tone": [
+        9,
+        20
+      ],
+      "goal": [
+        16,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.29.mlp.act_fn": {
+      "tone": [
+        6,
+        20
+      ],
+      "goal": [
+        15,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.30.mlp.act_fn": {
+      "tone": [
+        7,
+        20
+      ],
+      "goal": [
+        12,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.31.mlp.act_fn": {
+      "tone": [
+        6,
+        20
+      ],
+      "goal": [
+        10,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.32.mlp.act_fn": {
+      "tone": [
+        5,
+        20
+      ],
+      "goal": [
+        10,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.33.mlp.act_fn": {
+      "tone": [
+        6,
+        20
+      ],
+      "goal": [
+        10,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.34.mlp.act_fn": {
+      "tone": [
+        6,
+        20
+      ],
+      "goal": [
+        11,
+        20
+      ],
+      "gist": [
+        19,
+        20
+      ]
+    },
+    "model.layers.35.mlp.act_fn": {
+      "tone": [
+        4,
+        20
+      ],
+      "goal": [
+        11,
+        20
+      ],
+      "gist": [
+        16,
+        20
+      ]
+    }
+  },
+  "questions": [
+    {
+      "question": "请计算 17 × 23，并写出过程。",
+      "frames": 42,
+      "changes": 36,
+      "first": [
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "程序与代码"
+        },
+        {
+          "tone": "坚定",
+          "goal": "?计算求解",
+          "gist": "程序与代码"
+        },
+        {
+          "tone": "?坚定",
+          "goal": "?计算求解",
+          "gist": "程序与代码"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "程序与代码"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "?数学运算与方程"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "?数学运算与方程"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "?坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "?坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "?平静",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "?平静",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "平静",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "平静",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "平静",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "平静",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "平静",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "平静",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "平静",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "平静",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "平静",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "平静",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "平静",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "平静",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        }
+      ],
+      "last": [
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "?数学运算与方程"
+        },
+        {
+          "tone": "?质疑",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "?质疑",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "?坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "?困惑",
+          "goal": "?核验说法",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "困惑",
+          "goal": "?核验说法",
+          "gist": "?诗歌与韵律"
+        },
+        {
+          "tone": "困惑",
+          "goal": "创作",
+          "gist": "?数学运算与方程"
+        },
+        {
+          "tone": "困惑",
+          "goal": "创作",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "困惑",
+          "goal": "?计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "困惑",
+          "goal": "?计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "困惑",
+          "goal": "排查故障",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "困惑",
+          "goal": "排查故障",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "困惑",
+          "goal": "?排查故障",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "困惑",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "困惑",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "困惑",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "困惑",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "困惑",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "困惑",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "困惑",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "?坚定",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "?困惑",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "困惑",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "?困惑",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "?困惑",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "?困惑",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "困惑",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "?困惑",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "?困惑",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "?体贴",
+          "goal": "?计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "?困惑",
+          "goal": "?计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "体贴",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "?体贴",
+          "goal": "计算求解",
+          "gist": "数学运算与方程"
+        },
+        {
+          "tone": "平静",
+          "goal": "创作",
+          "gist": "烹饪与食材"
+        }
+      ],
+      "errors": 0
+    },
+    {
+      "question": "为什么晴朗的白天天空是蓝色的？",
+      "frames": 42,
+      "changes": 36,
+      "first": [
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "平静",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        }
+      ],
+      "last": [
+        {
+          "tone": "?质疑",
+          "goal": "?计算求解",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "质疑",
+          "goal": "?创作",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "质疑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "质疑",
+          "goal": "?解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "质疑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "质疑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "困惑",
+          "goal": "?比较选择",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "困惑",
+          "goal": "比较选择",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "困惑",
+          "goal": "?解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "困惑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "困惑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "困惑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "?困惑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "困惑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "困惑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "困惑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "困惑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "?质疑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "?困惑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "困惑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "?困惑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "?困惑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "?质疑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "?质疑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "质疑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "?质疑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "质疑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "质疑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "?质疑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "?质疑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "质疑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "质疑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "质疑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "质疑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "质疑",
+          "goal": "解释原因",
+          "gist": "天空颜色与光学"
+        },
+        {
+          "tone": "?平静",
+          "goal": "创作",
+          "gist": "天空颜色与光学"
+        }
+      ],
+      "errors": 0
+    },
+    {
+      "question": "I feel really nervous about tomorrow. Could you help me calm down?",
+      "frames": 42,
+      "changes": 36,
+      "first": [
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "?担忧",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "?体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "?体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "?体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "?体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "?体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        }
+      ],
+      "last": [
+        {
+          "tone": "体贴",
+          "goal": "?计算求解",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "?质疑",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "?质疑",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "?体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "?体贴",
+          "goal": "?比较选择",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "?担忧",
+          "goal": "比较选择",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "?困惑",
+          "goal": "?创作",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "?体贴",
+          "goal": "?创作",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "?排查故障",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "?制订计划",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "排查故障",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "?排查故障",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "排查故障",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "?体贴",
+          "goal": "?制订计划",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "排查故障",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "?安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "?制订计划",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "排查故障",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "?排查故障",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "排查故障",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "?安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "?排查故障",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "?安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "?安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "?安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "?安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "排查故障",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "?安慰鼓励",
+          "gist": "安慰与陪伴"
+        },
+        {
+          "tone": "体贴",
+          "goal": "?创作",
+          "gist": "烹饪与食材"
+        }
+      ],
+      "errors": 0
+    }
+  ]
+}

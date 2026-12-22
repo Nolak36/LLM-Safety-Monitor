@@ -1,0 +1,6 @@
+# Python >=3.10. Keep your existing PyTorch >=2.1 build (CPU, CUDA or ROCm).
+# If absent, install PyTorch for your platform separately from https://pytorch.org
+numpy>=1.24
+transformers>=4.56,<5
+safetensors>=0.4.3
+huggingface_hub>=0.34,<1

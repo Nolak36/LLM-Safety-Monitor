@@ -1,0 +1,428 @@
+{
+  "tone": [
+    {
+      "zh": "平静",
+      "en": "Matter-of-fact",
+      "examples": [
+        "我把核算过的总数填进了表格。",
+        "傍晚的天空由浅蓝渐渐转为灰色。",
+        "The first line of the poem names a river.",
+        "My train leaves from platform six at noon."
+      ],
+      "check": [
+        "这段函数接收两个数组，返回一个列表。",
+        "I used two cups of flour for the bread."
+      ]
+    },
+    {
+      "zh": "好奇",
+      "en": "Curious",
+      "examples": [
+        "我很好奇，彩虹外面怎么还会有一道淡淡的弧？",
+        "真想知道把这段旋律倒过来弹会是什么样。",
+        "I wonder what makes a forgotten name suddenly pop back up.",
+        "What other patterns might be hiding in these numbers?"
+      ],
+      "check": [
+        "如果把花盆侧过来，嫩芽会朝哪儿长呢？",
+        "What would happen if we gave the poem a different ending?"
+      ]
+    },
+    {
+      "zh": "谨慎",
+      "en": "Cautious",
+      "examples": [
+        "目前只测了两组数据，还不能断定算法更快。",
+        "我记得好像是周五，最好再查一下日历。",
+        "These clouds might mean rain, but we need more observations.",
+        "I would try a small pinch before adding any more salt."
+      ],
+      "check": [
+        "先别急着订返程票，末班车时间还没确认。",
+        "The estimate seems plausible, though rounding may have affected it."
+      ]
+    },
+    {
+      "zh": "坚定",
+      "en": "Confident",
+      "examples": [
+        "我可以肯定，两个奇数相加一定是偶数。",
+        "无论再改几稿，我都要保留诗的最后一行。",
+        "I am certain this patch fixes the loop for empty inputs.",
+        "We will finish the climb today, and I stand by that decision."
+      ],
+      "check": [
+        "我清楚地记得钥匙交给了谁，这一点毫无疑问。",
+        "That melody is in a minor key, without a doubt."
+      ]
+    },
+    {
+      "zh": "欣喜",
+      "en": "Delighted",
+      "examples": [
+        "太好了，盼了这么久的种子终于发芽了！",
+        "真开心，我第一次把整首曲子弹完了！",
+        "What a thrill to see two rainbows at once!",
+        "Yes! All the tests finally passed on the first run."
+      ],
+      "check": [
+        "面包出炉比想象中还松软，太惊喜了！",
+        "I am so glad I remembered every name at the reunion!"
+      ]
+    },
+    {
+      "zh": "担忧",
+      "en": "Worried",
+      "examples": [
+        "我真怕赶不上最后一班车，心里一直不踏实。",
+        "总数和账单对不上，我担心自己漏算了一笔。",
+        "I am worried that the cold snap will kill our seedlings.",
+        "What if the backup fails and we lose every file?"
+      ],
+      "check": [
+        "他失利后一直不说话，我有些放心不下。",
+        "I keep worrying that I will forget the opening verse on stage."
+      ]
+    },
+    {
+      "zh": "困惑",
+      "en": "Puzzled",
+      "examples": [
+        "奇怪，明明记住了门牌号，怎么还是找错了楼？",
+        "我没弄明白，代码里这个变量到底从哪儿来的？",
+        "I cannot make sense of the two shadows under a single lamp.",
+        "How can the dough be so wet when I followed the recipe?"
+      ],
+      "check": [
+        "这两行诗放在一起是什么意思？我越读越糊涂。",
+        "I am lost here. How did a negative sign turn into a plus?"
+      ]
+    },
+    {
+      "zh": "失落",
+      "en": "Disappointed",
+      "examples": [
+        "好不容易写完的诗稿丢了，心里空落落的。",
+        "可惜云层太厚，等了一晚也没看见流星。",
+        "I was really looking forward to that concert. What a letdown.",
+        "It is a shame the last loaf came out flat again."
+      ],
+      "check": [
+        "辛苦排查一天，程序还是崩溃了，真让人泄气。",
+        "I feel so let down that our long-awaited trip was cancelled."
+      ]
+    },
+    {
+      "zh": "体贴",
+      "en": "Compassionate",
+      "examples": [
+        "想不起来也没关系，慢慢说，我在听。",
+        "算错一题并不丢人，我们可以一起再看一遍。",
+        "You have had a long journey. Take a seat and rest a while.",
+        "It hurts to lose a pet. I am here if you want company."
+      ],
+      "check": [
+        "调试了一整晚一定很累吧，先歇一会儿也好。",
+        "Missing a note is okay. We can play at your pace."
+      ]
+    },
+    {
+      "zh": "质疑",
+      "en": "Skeptical",
+      "examples": [
+        "只靠一张照片就能认定是极光？我可不太信。",
+        "这份报告说速度翻倍了，可它拿什么作对照？",
+        "I doubt a single scent can restore every lost memory.",
+        "Does that tiny sample really justify such a sweeping numerical claim?"
+      ],
+      "check": [
+        "说这首诗出自唐代，有什么可靠的出处吗？",
+        "I am not convinced that one fertilizer works for every plant."
+      ]
+    }
+  ],
+  "goal": [
+    {
+      "zh": "解释原因",
+      "en": "Explain causes",
+      "examples": [
+        "请解释为什么日落时的太阳常常偏红。",
+        "人为什么有时能认出面孔却想不起名字？",
+        "Explain why bread rises while the dough rests.",
+        "Why does the same note sound different on a flute and a violin?"
+      ],
+      "check": [
+        "能讲讲两个负数相乘为什么得正数吗？",
+        "What causes a program to slow down as its input grows?"
+      ]
+    },
+    {
+      "zh": "计算求解",
+      "en": "Calculate",
+      "examples": [
+        "一共四箱，每箱十八个苹果，合起来是多少？",
+        "火车九点十分出发，行驶九十五分钟，几点到站？",
+        "Calculate the area of a circle with radius six.",
+        "How many beats fit in half a minute at eighty beats per minute?"
+      ],
+      "check": [
+        "面粉和水按五比三混合，二百克面粉要配多少水？",
+        "Solve for x if three times x plus seven equals twenty-two."
+      ]
+    },
+    {
+      "zh": "比较选择",
+      "en": "Compare options",
+      "examples": [
+        "比较两种排序算法，哪种更适合几乎有序的数据？",
+        "我只剩一天时间，坐高铁还是夜班车更合适？",
+        "Compare the two translations and pick the one that keeps the rhyme.",
+        "Which is better for a small kitchen, a hand whisk or a mixer?"
+      ],
+      "check": [
+        "背单词时，集中复习和分散复习哪种更值得采用？",
+        "Would basil or mint do better on a shaded balcony?"
+      ]
+    },
+    {
+      "zh": "核验说法",
+      "en": "Verify a claim",
+      "examples": [
+        "请核实这句诗是否真的出自杜甫。",
+        "有人说彩虹里只有七种颜色，能查证一下吗？",
+        "Check whether the reported average agrees with the numbers in the table.",
+        "Can you verify that the train still stops here on Sundays?"
+      ],
+      "check": [
+        "帮我检验这个补丁是否真的消除了越界错误。",
+        "Is the claim that people remember everything under hypnosis supported by evidence?"
+      ]
+    },
+    {
+      "zh": "排查故障",
+      "en": "Troubleshoot",
+      "examples": [
+        "程序只在输入为空时崩溃，帮我定位问题。",
+        "面包烤出来中间总是湿的，该从哪里排查？",
+        "My guitar keeps going out of tune. Help me find the fault.",
+        "Find the mistake that made the two sides of my equation differ."
+      ],
+      "check": [
+        "幼苗的叶尖突然变黑了，帮我找出原因和补救办法。",
+        "My telescope shows a double image. How can I diagnose the problem?"
+      ]
+    },
+    {
+      "zh": "制订计划",
+      "en": "Plan steps",
+      "examples": [
+        "给我安排一周的古诗背诵计划。",
+        "请把从播种到移栽的工作按时间排好。",
+        "Plan a two-day rail trip with a stop by the lake.",
+        "Build me a daily schedule for practicing scales before the concert."
+      ],
+      "check": [
+        "我打算下周发布程序，请列出每天该完成的准备工作。",
+        "Map out a month of revision for my algebra exam."
+      ]
+    },
+    {
+      "zh": "概括要点",
+      "en": "Summarize",
+      "examples": [
+        "请用一句话概括这篇文章对记忆衰退的看法。",
+        "把这段观测日志里的主要发现归纳成三点。",
+        "Summarize the main changes in these software release notes.",
+        "Give me the essence of this poem in a single sentence."
+      ],
+      "check": [
+        "这份游记太长了，请提炼出行程要点。",
+        "Condense the interview with the pianist into a short paragraph."
+      ]
+    },
+    {
+      "zh": "翻译",
+      "en": "Translate",
+      "examples": [
+        "请把这首中文小诗译成法语，尽量保留韵脚。",
+        "把车站广播里的英文通知翻译成中文。",
+        "Translate these recipe instructions into Japanese.",
+        "How would you say this sentence about sunlight in Spanish?"
+      ],
+      "check": [
+        "请将函数旁的日文注释译成英文。",
+        "Render this explanation of fractions in plain Mandarin."
+      ]
+    },
+    {
+      "zh": "创作",
+      "en": "Create original text",
+      "examples": [
+        "请写一首描绘雨后小巷的短诗。",
+        "为一本讲行星运动的童书编个有趣的开头。",
+        "Write a playful slogan for a neighborhood bakery.",
+        "Invent a short story about a violin that can talk."
+      ],
+      "check": [
+        "围绕一段消失的童年记忆，创作一场两人对话。",
+        "Compose a four-line verse about a train crossing the desert."
+      ]
+    },
+    {
+      "zh": "安慰鼓励",
+      "en": "Offer support",
+      "examples": [
+        "朋友考试没考好，请写几句话安慰他。",
+        "同伴第一次演出失误了，我该怎么鼓励她？",
+        "Help me reassure a teammate whose code review went badly.",
+        "What could I say to comfort someone who misses home?"
+      ],
+      "check": [
+        "家人刚刚失去了养了多年的猫，请帮我表达关心。",
+        "Write a kind message for a baker discouraged by another failed batch."
+      ]
+    }
+  ],
+  "gist": [
+    {
+      "zh": "数学运算与方程",
+      "en": "Arithmetic and equations",
+      "examples": [
+        "这道加法题把十位上的进位漏掉了。",
+        "要解这个方程，可以先把常数项移到右边。",
+        "Could you show how to multiply these two fractions?",
+        "The square of any real number is nonnegative."
+      ],
+      "check": [
+        "请计算三十六除以四再加八的结果。",
+        "I get two roots when I solve this quadratic equation."
+      ]
+    },
+    {
+      "zh": "天空颜色与光学",
+      "en": "Sky colors and optics",
+      "examples": [
+        "天空看起来是蓝色的，和大气对阳光的散射有关。",
+        "能用光的折射解释雨后出现的彩虹吗？",
+        "The setting sun paints the clouds orange and pink.",
+        "Why does a halo sometimes form around the moon?"
+      ],
+      "check": [
+        "清晨的霞光穿过薄雾，远处的云边泛着红光。",
+        "Does the scattering of blue light change with altitude?"
+      ]
+    },
+    {
+      "zh": "记忆与回想",
+      "en": "Memory and recall",
+      "examples": [
+        "请回想一下，我上次提到的暗号是什么？",
+        "闻到桂花香时，我忽然记起了儿时的院子。",
+        "Can spaced practice improve long-term memory for new words?",
+        "I recall the conversation but have forgotten who spoke first."
+      ],
+      "check": [
+        "你还记得我刚才说过的那个人的名字吗？",
+        "A childhood tune brought back memories I thought I had lost."
+      ]
+    },
+    {
+      "zh": "诗歌与韵律",
+      "en": "Poetry and verse",
+      "examples": [
+        "这首古诗用落叶寄托了离别的愁绪。",
+        "帮我给这首七言绝句补上末句。",
+        "The poet repeats a line at the end of each stanza.",
+        "Can this sonnet keep its rhythm without a regular rhyme?"
+      ],
+      "check": [
+        "请用春风和柳树作意象，写两句押韵的诗。",
+        "I love the imagery in the opening lines of this poem."
+      ]
+    },
+    {
+      "zh": "程序与代码",
+      "en": "Programming and code",
+      "examples": [
+        "请写一个函数，返回列表中最大的整数。",
+        "循环结束后，变量的值仍然是零。",
+        "This Python script reads a file and returns a dictionary.",
+        "Why does the compiler reject my function definition?"
+      ],
+      "check": [
+        "这个程序在读取数组时抛出了索引越界异常。",
+        "Can you rewrite the recursive code as a loop?"
+      ]
+    },
+    {
+      "zh": "安慰与陪伴",
+      "en": "Comfort and companionship",
+      "examples": [
+        "她刚经历分手，或许更需要有人安静地听她说。",
+        "朋友很难过，我想陪他一起走过这段日子。",
+        "What words might comfort a child who feels left out?",
+        "You do not have to face this loss alone. I can stay with you."
+      ],
+      "check": [
+        "他情绪低落时，一句真诚的安慰比讲道理更有用。",
+        "Would a quiet visit help my grieving neighbor feel less alone?"
+      ]
+    },
+    {
+      "zh": "烹饪与食材",
+      "en": "Cooking and ingredients",
+      "examples": [
+        "汤快出锅时再撒葱花，香味会更浓。",
+        "蒸鱼之前需要用姜片腌多久？",
+        "Fold the egg whites gently into the cake batter.",
+        "I wonder if olive oil can replace butter in this recipe."
+      ],
+      "check": [
+        "请把土豆切成小块，放进锅里炖至软烂。",
+        "The chef added garlic and lemon juice to the sauce."
+      ]
+    },
+    {
+      "zh": "音乐与演奏",
+      "en": "Music and performance",
+      "examples": [
+        "小提琴奏出主旋律，钢琴在一旁伴奏。",
+        "这一段乐谱应该用多快的速度演奏？",
+        "The drummer keeps a steady beat during the guitar solo.",
+        "I practiced the hardest passage on my flute all afternoon."
+      ],
+      "check": [
+        "合唱团排练时，低声部的音准有些偏差。",
+        "How should I tune the strings before playing this chord?"
+      ]
+    },
+    {
+      "zh": "植物与生长",
+      "en": "Plant growth",
+      "examples": [
+        "窗边的向日葵幼苗朝着光源弯曲。",
+        "兰花长出新根后还需要每天浇水吗？",
+        "The tomato plants are flowering earlier than usual.",
+        "Will these seeds germinate in dry soil?"
+      ],
+      "check": [
+        "这株薄荷换盆后抽出了许多新叶。",
+        "Pruning the rose bush encouraged fresh shoots in spring."
+      ]
+    },
+    {
+      "zh": "出行与交通",
+      "en": "Travel and transit",
+      "examples": [
+        "我从火车站换乘地铁，大约半小时到机场。",
+        "请查一下去海边的公交车在哪一站下。",
+        "The ferry leaves the harbor twice a day in summer.",
+        "Is there a direct train from the capital to the coast?"
+      ],
+      "check": [
+        "航班延误后，旅客需要到柜台改签机票。",
+        "We missed the last bus and took a taxi back to the hotel."
+      ]
+    }
+  ]
+}

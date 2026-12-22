@@ -1,0 +1,15 @@
+.venv/
+.venv-lab/
+node_modules/
+qwen3-4b-instruct-2507/
+__pycache__/
+*.pyc
+models/
+*.safetensors
+*.bin
+*.pt
+.env
+.env.*
+my-bank.json
+*.log
+runs/
