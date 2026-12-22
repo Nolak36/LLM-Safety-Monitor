@@ -8,7 +8,7 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parent
 FILES = """
-README.md README_ZH.md README_EN.md LICENSE INSTALL_PROMPT.md .gitignore
+README.md README_ZH.md README_EN.md CONTRIBUTING.md LICENSE INSTALL_PROMPT.md .gitignore
 setup14.py requirements.txt run.sh Launch.cmd Demo.cmd chat14.py probes15.py tap15.py references15.json
 chat.css chat.js verify15.py test_local15.py test_tap15.py test_probes15.py test_references15.py test_setup14.py test_chat14.py
 webtest15.cjs Monitor-ZH.cmd Monitor-EN.cmd HF-Local.cmd

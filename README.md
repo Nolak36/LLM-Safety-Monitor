@@ -1,6 +1,10 @@
 # LLM Safety Monitor
 
-[中文指南](README_ZH.md) · [English guide](README_EN.md) · [AI 安装提示词 / Installation prompts](INSTALL_PROMPT.md) · [MIT](LICENSE)
+**开源大语言模型安全监控与可解释性工具 · Open-source LLM safety monitoring and interpretability for local models**
+
+[中文指南](README_ZH.md) · [English guide](README_EN.md) · [安装提示词 / Installation prompts](INSTALL_PROMPT.md) · [MIT](LICENSE)
+
+**[欢迎贡献 / Contributions welcome](CONTRIBUTING.md)** · [提交案例 / Open an issue](https://github.com/Nolak36/LLM-Safety-Monitor/issues/new) · [参与讨论 / Browse issues](https://github.com/Nolak36/LLM-Safety-Monitor/issues)
 
 **欢迎开发者接入自己的大语言模型，逐层开展安全监测。** 当你要求模型核实一条说法时，哪些计算管线的激活更接近“核验说法”，哪些更接近“创作”？在输入与逐步生成之间切换，查看每一层的目的候选、语气和主题，找出值得复核的变化。
 
@@ -46,7 +50,13 @@ python chat14.py --model "/path/to/model" --lang en
 - 默认模型需另行下载（约 7.49 GiB）。若已有本地权重，可直接使用上面的路径方式。仅返回文本的 API 无法提供内部激活。
 - Other models need a compatible local Transformers causal LM, tokenizer, safetensors and accessible PyTorch modules. Coverage varies by architecture. Keep the local session URL private.
 
-## 复核与贡献 · Review and contribute
+## 参与开发 · Contribute
+
+第一次参与？可以先检查一组中英双语样本，或用自己的模型提交兼容性报告。文档和样本测试无需下载模型。[查看贡献指南](CONTRIBUTING.md)
+
+First contribution? Review a pair of Chinese and English examples or report how your model works with the monitor. You can check the reference bank with Python alone. [See the contribution guide](CONTRIBUTING.md)
+
+## 复核探针 · Validate the probes
 
 复制 [双语参考库](references15.json)，为自己的场景编写参考句和独立测试句，再用 `--references my-bank.json` 启动。默认示例覆盖常见任务，未验证为通用安全分类器。欢迎贡献模型适配、可复现的误判案例和多语言样本。请勿提交私人对话、密钥或权重。
 
